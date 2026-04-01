@@ -20,7 +20,7 @@ class BrasilDomainApp extends StatelessWidget {
         theme: ThemeData(
           useMaterial3: true,
           colorScheme: ColorScheme.fromSeed(
-            seedColor: const Color(0xFF009C3B), // verde Brasil
+            seedColor: const Color(0xFF009C3B), 
             brightness: Brightness.light,
           ),
         ),

@@ -18,17 +18,17 @@ class DomainStatusHelper {
   };
 
   static const Map<int, Color> _statusColors = {
-    0: Color(0xFF2E7D32),  // verde escuro - disponível
-    1: Color(0xFF558B2F),  // verde oliva - disponível com ressalvas
-    2: Color(0xFFC62828),  // vermelho - registrado
-    3: Color(0xFFB71C1C),  // vermelho escuro - indisponível
-    4: Color(0xFF6A1B9A),  // roxo - inválido
-    5: Color(0xFFE65100),  // laranja escuro
-    6: Color(0xFFF57C00),  // laranja
-    7: Color(0xFFFF8F00),  // âmbar
-    8: Color(0xFF37474F),  // cinza escuro - erro
-    9: Color(0xFF1565C0),  // azul - competitivo
-    10: Color(0xFF546E7A), // cinza azulado - desconhecido
+    0: Color(0xFF2E7D32),  
+    1: Color(0xFF558B2F),  
+    2: Color(0xFFC62828),  
+    3: Color(0xFFB71C1C),  
+    4: Color(0xFF6A1B9A),  
+    5: Color(0xFFE65100),  
+    6: Color(0xFFF57C00),  
+    7: Color(0xFFFF8F00),  
+    8: Color(0xFF37474F),  
+    9: Color(0xFF1565C0),  
+    10: Color(0xFF546E7A), 
   };
 
   static const Map<int, IconData> _statusIcons = {

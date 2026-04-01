@@ -62,7 +62,7 @@ class DomainResultCard extends StatelessWidget {
             const Divider(height: 1),
             const SizedBox(height: 16),
 
-            // Info fields
+     
             if (domain.status != null)
               _InfoRow(
                 icon: Icons.info_outline_rounded,

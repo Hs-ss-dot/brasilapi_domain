@@ -65,7 +65,7 @@ class _HomeViewState extends State<HomeView> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  // Search field
+                 
                   Row(
                     children: [
                       Expanded(
@@ -124,7 +124,7 @@ class _HomeViewState extends State<HomeView> {
 
                   const SizedBox(height: 20),
 
-                  // Loading indicator
+                 
                   if (vm.isLoading)
                     const Center(
                       child: Padding(
@@ -139,7 +139,7 @@ class _HomeViewState extends State<HomeView> {
                       ),
                     ),
 
-                  // Error state
+                  
                   if (vm.hasError && !vm.isLoading)
                     Container(
                       padding: const EdgeInsets.all(16),
@@ -163,12 +163,12 @@ class _HomeViewState extends State<HomeView> {
                       ),
                     ),
 
-                  // Result
+                  
                   if (vm.hasResult && !vm.isLoading) ...[
                     DomainResultCard(domain: vm.domain!),
                   ],
 
-                  // History
+                 
                   if (vm.searchHistory.isNotEmpty &&
                       vm.state == DomainViewState.idle) ...[
                     const SizedBox(height: 8),
